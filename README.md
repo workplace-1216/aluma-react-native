@@ -118,12 +118,19 @@ keytool -genkeypair -v -keystore breathwork-release-key.keystore -alias breathwo
 
 Add:
 
+
+
+
+
 ```
 MYAPP_UPLOAD_STORE_FILE=breathwork-release-key.keystore
 MYAPP_UPLOAD_KEY_ALIAS=breathwork
 MYAPP_UPLOAD_STORE_PASSWORD=your_store_password
 MYAPP_UPLOAD_KEY_PASSWORD=your_key_password
 ```
+
+
+
 
 #### 5. Update `android/app/build.gradle`
 
